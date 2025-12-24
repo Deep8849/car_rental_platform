@@ -5,4 +5,3 @@ export interface BaseEvent {
     occurredAt: string;
     version: number;
 }
-//# sourceMappingURL=baseEvent.d.ts.map

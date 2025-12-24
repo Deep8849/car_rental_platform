@@ -12,11 +12,7 @@ export abstract class BaseConsumer<T> {
   protected readonly dlqProducer: EventProducer;
 
 
-  constructor(
-    kafka: Kafka,
-    topic: string,
-    groupId: string
-  ) {
+  constructor( kafka: Kafka,topic: string,groupId: string) {
     this.kafka = kafka;
     this.topic = topic;
     this.groupId = groupId;
@@ -83,7 +79,5 @@ export abstract class BaseConsumer<T> {
       process.exit(0);
     };
 
-    // process.on("SIGINT", shutdown);
-    // process.on("SIGTERM", shutdown);
   }
 } 

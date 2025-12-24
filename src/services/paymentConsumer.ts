@@ -8,10 +8,7 @@ import {
 } from "../contract/paymentEvent.js";
 import { EventType } from "../contract/eventTypes.js";
 
-export type PaymentEvent =
-  | PaymentRequestEvent
-  | PaymentSuccessEvent
-  | PaymentFailedEvent;
+export type PaymentEvent = PaymentRequestEvent | PaymentSuccessEvent | PaymentFailedEvent;
 
 export class PaymentConsumer extends BaseConsumer<PaymentEvent> {
   private producer: EventProducer;
@@ -33,11 +30,11 @@ export class PaymentConsumer extends BaseConsumer<PaymentEvent> {
         break;
 
       case EventType.PAYMENT_SUCCESS:
-      console.log(" Payment success acknowledged:", event.rentalId);
+      console.log(" Payment success:", event.rentalId);
       break;
 
       case EventType.PAYMENT_FAILED:
-      console.log(" Payment failure acknowledged:", event.rentalId);
+      console.log(" Payment failure:", event.rentalId);
       break;
 
 

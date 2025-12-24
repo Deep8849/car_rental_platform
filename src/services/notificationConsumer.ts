@@ -36,7 +36,7 @@ export class NotificationConsumer extends BaseConsumer<NotificationTriggerEvent>
         break;
 
       default:
-        // ignore other events
+        
         break;
     }
   }

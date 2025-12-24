@@ -5,4 +5,3 @@ export interface DeadLetterEvent {
     errorMessage: string;
     occurredAt: string;
 }
-//# sourceMappingURL=deadLatterEvent.d.ts.map
